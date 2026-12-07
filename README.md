@@ -25,6 +25,18 @@ Public examples use synthetic recordings. Exploratory group comparisons are not 
 | [Titanic Survival Prediction](https://github.com/amirnasresfahani01/titanic-ml-project) | Classification, feature engineering, baseline comparison | [Classification baseline](https://github.com/amirnasresfahani01/titanic-ml-project#run-the-classification-baseline) |
 | [Local File Indexing and Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | Local search, HTML extraction, SQLite and MySQL | [Standalone search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine#run-the-standalone-search) |
 
+## Visual results and verified evaluations
+
+| Project | Evidence and analysis |
+| --- | --- |
+| Mental health activity | [Research gallery](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md) — observed aggregate contrast and synthetic feature verification |
+| House price regression | [Verified evaluation](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) — Ridge versus median baseline |
+| Titanic classification | [Verified evaluation](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) — logistic regression versus majority baseline |
+
+![Synthetic activity feature comparison](https://raw.githubusercontent.com/amirnasresfahani01/mental-health-activity-analysis/main/docs/assets/synthetic-activity-profiles.svg)
+
+The figure above uses invented activity profiles, not participant observations. Each evaluation report distinguishes measured results, synthetic checks and limitations.
+
 ## Technical toolkit
 
 | Area | Tools used in projects |
