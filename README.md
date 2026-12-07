@@ -22,20 +22,75 @@ A research prototype for minute-level actigraphy: streaming validation, particip
 
 ## Selected projects
 
-| Project | Engineering focus | Recorded evidence |
-| --- | --- | --- |
-| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Data validation, RFM, Spark, Hadoop, SQL | [541,909 input rows; verified Python–Spark aggregation parity](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) |
-| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Regression, preprocessing pipelines, cross-validation | [Ridge test MAE 22,331.01 vs median baseline 59,568.25](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) |
-| [Titanic Machine Learning](https://github.com/amirnasresfahani01/titanic-ml-project) | Classification, feature engineering, baseline evaluation | [80.45% test accuracy; positive-class F1 0.7244](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) |
-| [Local File Indexing & Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | SQLite, HTML parsing, CLI, performance testing | [1,000 synthetic files; 100 expected matches verified](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md) |
+### [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics)
 
-Recorded metrics come from the cited reports and runs; they are not live counters or guarantees of generalization.
+[![Automated checks](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/actions)
 
-## Visual evidence
+Data validation · Apache Spark · RFM segmentation
 
-[![Retail pipeline dashboard](https://raw.githubusercontent.com/amirnasresfahani01/ecommerce-customer-analytics/main/images/verified-retail-dashboard.svg)](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md)
+**541,909 source rows · Python–Spark aggregation parity verified.**
 
-[Regression evaluation](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) · [Classification evaluation](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) · [Search performance](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md) · [Synthetic rest-activity figures](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md)
+[View report and methodology](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) · [Source code](https://github.com/amirnasresfahani01/ecommerce-customer-analytics)
+
+<details>
+<summary>View evaluation figure</summary>
+
+[![E-Commerce Customer Analytics — recorded evaluation](https://raw.githubusercontent.com/amirnasresfahani01/ecommerce-customer-analytics/main/images/verified-retail-dashboard.svg)](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md)
+
+</details>
+
+### [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction)
+
+[![Automated checks](https://github.com/amirnasresfahani01/house-price-prediction/actions/workflows/baseline.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/house-price-prediction/actions)
+
+Regression · preprocessing · five-fold cross-validation
+
+**62.51% lower held-out MAE than median baseline.**
+
+[View report and methodology](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) · [Source code](https://github.com/amirnasresfahani01/house-price-prediction)
+
+<details>
+<summary>View evaluation figure</summary>
+
+[![House Price Prediction — recorded evaluation](https://raw.githubusercontent.com/amirnasresfahani01/house-price-prediction/main/assets/verified-baseline-evaluation.svg)](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md)
+
+</details>
+
+### [Titanic Machine Learning](https://github.com/amirnasresfahani01/titanic-ml-project)
+
+[![Automated checks](https://github.com/amirnasresfahani01/titanic-ml-project/actions/workflows/baseline.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/titanic-ml-project/actions)
+
+Classification · feature engineering · stratified evaluation
+
+**80.45% held-out accuracy · positive-class F1 0.7244.**
+
+[View report and methodology](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) · [Source code](https://github.com/amirnasresfahani01/titanic-ml-project)
+
+<details>
+<summary>View evaluation figure</summary>
+
+[![Titanic Machine Learning — recorded evaluation](https://raw.githubusercontent.com/amirnasresfahani01/titanic-ml-project/main/assets/verified-baseline-evaluation.svg)](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md)
+
+</details>
+
+### [Local File Indexing & Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine)
+
+[![Automated checks](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/actions)
+
+SQLite · HTML parsing · CLI · performance testing
+
+**1,000 synthetic files · all 100 expected matches verified.**
+
+[View report and methodology](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md) · [Source code](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine)
+
+<details>
+<summary>View evaluation figure</summary>
+
+[![Local File Indexing & Search — recorded evaluation](https://raw.githubusercontent.com/amirnasresfahani01/local-file-indexing-and-search-engine/main/assets/search-benchmark.svg)](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md)
+
+</details>
+
+Recorded metrics are historical, linked to their evidence, and not live counters or guarantees of generalization.
 
 ## Technical toolkit
 
