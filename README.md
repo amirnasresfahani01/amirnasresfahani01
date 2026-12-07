@@ -1,22 +1,42 @@
 # Amir Nasr Esfahani
 
-I build Python projects in applied machine learning, data engineering, and reproducible analysis. My research interests include digital mental health and time-series analysis, especially how data quality and recording coverage affect what can be learned from wearable sensors.
+**Applied Machine Learning · Data Science · Data Engineering**
 
-## Start here
+I build Python projects focused on reproducible analysis, reliable data pipelines, and transparent model evaluation. My research interests include digital mental health, wearable sensing, and time-series analysis.
+
+## Featured research
 
 ### [Mental Health & Activity Data Analysis](https://github.com/amirnasresfahani01/mental-health-activity-analysis)
 
-A research prototype for minute-level wrist actigraphy. The pipeline validates streaming CSV records, tracks missing minutes, and builds participant-level summaries with configurable coverage criteria. The public example uses synthetic recordings, and GitHub Actions checks locked Python environments on Windows and Ubuntu.
+A research prototype for minute-level wrist actigraphy, with streaming CSV validation, recording coverage checks, and participant-level aggregation.
 
-[Run the synthetic example](https://github.com/amirnasresfahani01/mental-health-activity-analysis#run-the-synthetic-prototype) · [Inspect the tests](https://github.com/amirnasresfahani01/mental-health-activity-analysis/tree/main/tests) · [View CI runs](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions)
+- [Exploratory Depresjon aggregate report](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md)
+- [Synthetic example and setup](https://github.com/amirnasresfahani01/mental-health-activity-analysis#run-the-synthetic-prototype)
+- [Automated tests](https://github.com/amirnasresfahani01/mental-health-activity-analysis/tree/main/tests) · [CI runs](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions)
 
-## More projects
+Public examples use synthetic recordings. Exploratory group comparisons are not clinical diagnostic or causal findings.
 
-| Project | What to look for |
+## Selected engineering and machine learning projects
+
+| Project | Focus | Reproducible entry point |
+| --- | --- | --- |
+| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Transaction validation, revenue aggregation, RFM segmentation, Spark parity | [Retail pipeline](https://github.com/amirnasresfahani01/ecommerce-customer-analytics#run-the-retail-pipeline) |
+| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Regression, preprocessing, held-out evaluation | [Regression baseline](https://github.com/amirnasresfahani01/house-price-prediction#run-the-regression-baseline) |
+| [Titanic Survival Prediction](https://github.com/amirnasresfahani01/titanic-ml-project) | Classification, feature engineering, baseline comparison | [Classification baseline](https://github.com/amirnasresfahani01/titanic-ml-project#run-the-classification-baseline) |
+| [Local File Indexing and Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | Local search, HTML extraction, SQLite and MySQL | [Standalone search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine#run-the-standalone-search) |
+
+## Technical toolkit
+
+| Area | Tools used in projects |
 | --- | --- |
-| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Transaction cleaning, revenue analysis, and RFM customer segmentation with examples using Spark, Hadoop, and MongoDB. |
-| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Feature engineering and regression model comparison on the Ames housing dataset. |
-| [Titanic Survival Prediction](https://github.com/amirnasresfahani01/titanic-ml-project) | Logistic regression baseline, tree-based model comparison, and classification evaluation in notebooks. |
-| [Local File Indexing and Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | Python and MySQL prototype for local file metadata, HTML text extraction, and terminal search. |
+| Data analysis | Python, pandas, NumPy, Jupyter |
+| Machine learning | scikit-learn |
+| Data engineering | SQL, SQLite, MySQL, Apache Spark, Hadoop, MongoDB |
+| Reproducibility | Git, uv, GitHub Actions, unittest |
 
-I use Python, pandas, NumPy, scikit-learn, SQL, and Jupyter for analysis, and uv and GitHub Actions to make environments and checks repeatable.
+## Working principles
+
+- Separate measured results from planned experiments.
+- Evaluate models against explicit baselines and held-out data.
+- Document data provenance, preprocessing choices, and limitations.
+- Keep sensitive research records and credentials out of public repositories.
