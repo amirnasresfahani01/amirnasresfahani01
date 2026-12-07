@@ -1,72 +1,17 @@
-# Hi, I'm Amir Nasr Esfahani 👋
+# Amir Nasr Esfahani
 
-I'm passionate about **Data Science, Machine Learning, and building real-world data projects with Python**.
+I build Python projects for data analysis, machine learning, and data engineering. My work covers data validation, feature engineering, model evaluation, and reproducible workflows.
 
-Currently building a strong portfolio in Data Science.
+## Selected projects
 
----
+| Project | What it demonstrates |
+| --- | --- |
+| [Mental Health & Activity Data Analysis](https://github.com/amirnasresfahani01/mental-health-activity-analysis) | Time-series validation, participant-level summaries, and exploratory comparison using synthetic examples and automated checks. |
+| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Transaction cleaning, revenue analysis, RFM customer segmentation, and examples with Hadoop, Spark, and MongoDB. |
+| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Regression pipelines and model comparison on the Ames housing dataset. |
+| [Titanic Survival Prediction](https://github.com/amirnasresfahani01/titanic-ml-project) | Exploratory analysis, feature engineering, and classification model evaluation. |
+| [Local File Indexing and Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | File metadata indexing, HTML text extraction, and terminal search with Python and MySQL. |
 
-## Skills
-```
-Python
-Pandas
-NumPy
-Scikit-learn
-Data Visualization
-Machine Learning
-Exploratory Data Analysis (EDA)
-```
----
+## Tools
 
-## Data Science Projects
-
-### Titanic Survival Prediction
-
-End-to-end machine learning project predicting passenger survival on the Titanic dataset.
-
-Key steps:
-
-* Data exploration
-* Feature engineering
-* Classification modeling
-* Model evaluation
-
-Repository:
-https://github.com/amirnasresfahani01/titanic-ml-project
-
-
----
-
-### House Price Prediction
-
-Machine learning regression project predicting house prices using multiple regression models.
-
-Key steps:
-
-* Data cleaning
-* Exploratory data analysis
-* Feature engineering
-* Model training and evaluation
-
-Repository:
-https://github.com/amirnasresfahani01/house-price-prediction
-
----
-
-## Currently Learning
-
-Advanced Machine Learning
-Model optimization
-Building professional data science projects
-
----
-
-## Goal
-
-My goal is to become a professional **Data Scientist** and work on impactful machine learning solutions.
-
----
-
-## Connect
-
-GitHub: https://github.com/amirnasresfahani01
+Python, pandas, NumPy, scikit-learn, SQL, MySQL, Jupyter, Spark, Hadoop, MongoDB, Docker, and GitHub Actions.
