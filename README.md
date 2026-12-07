@@ -103,6 +103,12 @@ Recorded metrics are historical, linked to their evidence, and not live counters
 | Visualization | Matplotlib, Seaborn, reproducible SVG reports |
 | Engineering quality | Git, GitHub Actions, unittest, uv, locked environments |
 
+## Portfolio website
+
+[Static portfolio source](docs/index.html) · [Local preview and GitHub Pages setup](docs/README.md)
+
+The standalone responsive portfolio is versioned here. A live Pages deployment has not been verified.
+
 ## Engineering principles
 
 - Validate inputs, preserve provenance and document preprocessing.
