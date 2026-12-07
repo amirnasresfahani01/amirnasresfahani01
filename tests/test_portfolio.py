@@ -84,7 +84,7 @@ class PortfolioTests(unittest.TestCase):
             self.assertNotIn(tag, self.page.elements)
         for path in ("README.md", "docs/index.html", "assets/portfolio-banner.svg"):
             content = (ROOT / path).read_text(encoding="utf-8").casefold()
-            for term in ("pavia", "hamburg", "leibniz", "universitadipavia"):
+            for term in ("university", "student", "academic background", "education history"):
                 self.assertNotIn(term, content, path)
 
 
