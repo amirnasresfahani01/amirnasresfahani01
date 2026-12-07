@@ -1,0 +1,92 @@
+"""Offline structural checks for the public static portfolio."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+OWNER = "amirnasresfahani01"
+PROJECTS = {
+    "mental-health-activity-analysis",
+    "ecommerce-customer-analytics",
+    "house-price-prediction",
+    "titanic-ml-project",
+    "local-file-indexing-and-search-engine",
+}
+
+
+class PortfolioParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.elements = []
+        self.ids = []
+        self.urls = []
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        self.elements.append(tag)
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.append(a["id"])
+        for attr in ("href", "src"):
+            if attr in a:
+                self.urls.append(a[attr])
+        if tag == "img":
+            self.images.append(a)
+        if any(k.startswith("on") for k in a):
+            raise ValueError("Inline event handlers are not allowed")
+
+
+class PortfolioTests(unittest.TestCase):
+    def setUp(self):
+        self.html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+        self.page = PortfolioParser()
+        self.page.feed(self.html)
+        self.page.close()
+
+    def test_structure(self):
+        for tag in ("html", "head", "title", "main", "h1", "nav", "footer"):
+            self.assertEqual(self.page.elements.count(tag), 1, tag)
+        self.assertEqual(self.page.elements.count("article"), 5)
+        self.assertEqual(len(self.page.ids), len(set(self.page.ids)))
+        self.assertIn('name="viewport"', self.html)
+        self.assertIn('lang="en"', self.html)
+
+    def test_local_links_and_allowed_hosts(self):
+        for url in self.page.urls:
+            with self.subTest(url=url):
+                p = urlsplit(url)
+                if url.startswith("#"):
+                    self.assertIn(p.fragment, self.page.ids)
+                elif p.scheme:
+                    self.assertEqual(p.scheme, "https")
+                    self.assertIn(p.netloc, ("github.com", "raw.githubusercontent.com"))
+                    self.assertEqual(p.path.split("/")[1], OWNER)
+                else:
+                    self.assertFalse(p.netloc)
+                    target = (ROOT / "docs" / p.path).resolve()
+                    self.assertTrue(target.is_relative_to(ROOT / "docs"))
+                    self.assertTrue(target.is_file())
+
+    def test_project_evidence_and_images(self):
+        self.assertEqual(len(self.page.images), 5)
+        for img in self.page.images:
+            self.assertTrue(img.get("alt", "").strip())
+        for project in PROJECTS:
+            base = f"https://github.com/{OWNER}/{project}"
+            self.assertIn(base, self.page.urls)
+            self.assertIn(base + "/actions", self.page.urls)
+            self.assertTrue(any(u.startswith(base + "/blob/main/docs/") for u in self.page.urls))
+            self.assertTrue(any(i["src"].startswith(f"https://raw.githubusercontent.com/{OWNER}/{project}/main/") for i in self.page.images))
+
+    def test_public_content_guard(self):
+        for tag in ("script", "iframe", "form", "object", "embed"):
+            self.assertNotIn(tag, self.page.elements)
+        for path in ("README.md", "docs/index.html", "assets/portfolio-banner.svg"):
+            content = (ROOT / path).read_text(encoding="utf-8").casefold()
+            for term in ("university", "student", "academic background", "education history"):
+                self.assertNotIn(term, content, path)
+
+
+if __name__ == "__main__":
+    unittest.main()
