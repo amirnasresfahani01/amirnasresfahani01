@@ -87,6 +87,23 @@ class PortfolioTests(unittest.TestCase):
             for term in ("university", "student", "academic background", "education history"):
                 self.assertNotIn(term, content, path)
 
+    def test_metadata_and_resource_policy(self):
+        for marker in ('name="description"', 'name="referrer" content="no-referrer"',
+                       'property="og:title"', 'property="og:description"',
+                       'href="favicon.svg"'):
+            self.assertIn(marker, self.html)
+        self.assertIn('http-equiv="Content-Security-Policy"', self.html)
+        self.assertIn("script-src 'none'", self.html)
+        self.assertIn("object-src 'none'", self.html)
+
+    def test_profile_and_website_reference_same_reports(self):
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        reports = {u for u in self.page.urls if "/blob/main/docs/" in u}
+        self.assertEqual(len(reports), 5)
+        for report in reports:
+            self.assertIn(report, profile)
+        self.assertIn("assets/portfolio-banner.svg", profile)
+
 
 if __name__ == "__main__":
     unittest.main()
