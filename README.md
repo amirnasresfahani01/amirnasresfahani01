@@ -6,6 +6,8 @@
 
 I build reproducible Python workflows for statistical analysis, machine learning and data processing. My research interests include digital mental health, wearable sensing and time-series analysis. This portfolio emphasizes working implementations, documented evaluations and transparent limitations.
 
+[Technical evidence index](EVIDENCE.md) · [Portfolio quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+
 ## Featured research · Digital mental health
 
 ### [Mental Health & Activity Data Analysis](https://github.com/amirnasresfahani01/mental-health-activity-analysis)
