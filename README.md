@@ -29,6 +29,7 @@ Public examples use synthetic recordings. Exploratory group comparisons are not 
 
 | Project | Evidence and analysis |
 | --- | --- |
+| E-commerce analytics | [Verified retail dashboard](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) — aggregate retail metrics and Python–Spark parity |
 | Mental health activity | [Research gallery](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md) — observed aggregate contrast and synthetic feature verification |
 | House price regression | [Verified evaluation](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) — Ridge versus median baseline |
 | Titanic classification | [Verified evaluation](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) — logistic regression versus majority baseline |
