@@ -1,55 +1,58 @@
 # Amir Nasr Esfahani
 
-**Applied Machine Learning · Data Science · Data Engineering**
+![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)
 
-I build Python projects focused on reproducible analysis, reliable data pipelines, and transparent model evaluation. My research interests include digital mental health, wearable sensing, and time-series analysis.
+**Applied Machine Learning | Data Science | Data Engineering**
 
-## Featured research
+I build reproducible Python workflows for statistical analysis, machine learning and data processing. My research interests include digital mental health, wearable sensing and time-series analysis. This portfolio emphasizes working implementations, documented evaluations and transparent limitations.
+
+## Featured research · Digital mental health
 
 ### [Mental Health & Activity Data Analysis](https://github.com/amirnasresfahani01/mental-health-activity-analysis)
 
-A research prototype for minute-level wrist actigraphy, with streaming CSV validation, recording coverage checks, and participant-level aggregation.
+[![Research checks](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions/workflows/repository-checks.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions) [![Locked environment](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions/workflows/locked-restore.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions)
 
-- [Exploratory Depresjon aggregate report](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md)
-- [Synthetic example and setup](https://github.com/amirnasresfahani01/mental-health-activity-analysis#run-the-synthetic-prototype)
-- [Automated tests](https://github.com/amirnasresfahani01/mental-health-activity-analysis/tree/main/tests) · [CI runs](https://github.com/amirnasresfahani01/mental-health-activity-analysis/actions)
+A research prototype for minute-level actigraphy: streaming validation, participant-level summaries, group comparisons, bootstrap uncertainty, independent reproduction, synthetic regression and rest-activity feature extraction.
 
-Public examples use synthetic recordings. Exploratory group comparisons are not clinical diagnostic or causal findings.
+[![Observed aggregate activity comparison](https://raw.githubusercontent.com/amirnasresfahani01/mental-health-activity-analysis/main/docs/assets/depresjon-activity-contrast.png)](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md)
 
-## Selected engineering and machine learning projects
+**55 participants · 1,481,760 included minute observations** in the documented exploratory comparison. Participant-level inference, not clinical diagnosis or causation.
 
-| Project | Focus | Reproducible entry point |
+[Aggregate report](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md) · [Visual research gallery](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md) · [Code and setup](https://github.com/amirnasresfahani01/mental-health-activity-analysis#run-the-synthetic-prototype)
+
+## Selected projects
+
+| Project | Engineering focus | Recorded evidence |
 | --- | --- | --- |
-| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Transaction validation, revenue aggregation, RFM segmentation, Spark parity | [Retail pipeline](https://github.com/amirnasresfahani01/ecommerce-customer-analytics#run-the-retail-pipeline) |
-| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Regression, preprocessing, held-out evaluation | [Regression baseline](https://github.com/amirnasresfahani01/house-price-prediction#run-the-regression-baseline) |
-| [Titanic Survival Prediction](https://github.com/amirnasresfahani01/titanic-ml-project) | Classification, feature engineering, baseline comparison | [Classification baseline](https://github.com/amirnasresfahani01/titanic-ml-project#run-the-classification-baseline) |
-| [Local File Indexing and Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | Local search, HTML extraction, SQLite and MySQL | [Standalone search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine#run-the-standalone-search) |
+| [E-Commerce Customer Analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | Data validation, RFM, Spark, Hadoop, SQL | [541,909 input rows; verified Python–Spark aggregation parity](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) |
+| [House Price Prediction](https://github.com/amirnasresfahani01/house-price-prediction) | Regression, preprocessing pipelines, cross-validation | [Ridge test MAE 22,331.01 vs median baseline 59,568.25](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) |
+| [Titanic Machine Learning](https://github.com/amirnasresfahani01/titanic-ml-project) | Classification, feature engineering, baseline evaluation | [80.45% test accuracy; positive-class F1 0.7244](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) |
+| [Local File Indexing & Search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | SQLite, HTML parsing, CLI, performance testing | [1,000 synthetic files; 100 expected matches verified](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md) |
 
-## Visual results and verified evaluations
+Recorded metrics come from the cited reports and runs; they are not live counters or guarantees of generalization.
 
-| Project | Evidence and analysis |
-| --- | --- |
-| E-commerce analytics | [Verified retail dashboard](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) — aggregate retail metrics and Python–Spark parity |
-| Mental health activity | [Research gallery](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md) — observed aggregate contrast and synthetic feature verification |
-| House price regression | [Verified evaluation](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) — Ridge versus median baseline |
-| Titanic classification | [Verified evaluation](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) — logistic regression versus majority baseline |
+## Visual evidence
 
-![Synthetic activity feature comparison](https://raw.githubusercontent.com/amirnasresfahani01/mental-health-activity-analysis/main/docs/assets/synthetic-activity-profiles.svg)
+[![Retail pipeline dashboard](https://raw.githubusercontent.com/amirnasresfahani01/ecommerce-customer-analytics/main/images/verified-retail-dashboard.svg)](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md)
 
-The figure above uses invented activity profiles, not participant observations. Each evaluation report distinguishes measured results, synthetic checks and limitations.
+[Regression evaluation](https://github.com/amirnasresfahani01/house-price-prediction/blob/main/docs/verified-baseline-evaluation.md) · [Classification evaluation](https://github.com/amirnasresfahani01/titanic-ml-project/blob/main/docs/verified-baseline-evaluation.md) · [Search performance](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md) · [Synthetic rest-activity figures](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/visual-gallery.md)
 
 ## Technical toolkit
 
-| Area | Tools used in projects |
+| Domain | Tools and methods used in projects |
 | --- | --- |
-| Data analysis | Python, pandas, NumPy, Jupyter |
-| Machine learning | scikit-learn |
-| Data engineering | SQL, SQLite, MySQL, Apache Spark, Hadoop, MongoDB |
-| Reproducibility | Git, uv, GitHub Actions, unittest |
+| Programming & analysis | Python, SQL, NumPy, pandas, Jupyter |
+| Applied ML | scikit-learn, regression, classification, preprocessing, cross-validation |
+| Statistical computing | Bootstrap, effect sizes, OLS, HC3, influence diagnostics |
+| Data engineering | Apache Spark, Hadoop, SQLite, MySQL, MongoDB, Docker |
+| Visualization | Matplotlib, Seaborn, reproducible SVG reports |
+| Engineering quality | Git, GitHub Actions, unittest, uv, locked environments |
 
-## Working principles
+## Engineering principles
 
-- Separate measured results from planned experiments.
-- Evaluate models against explicit baselines and held-out data.
-- Document data provenance, preprocessing choices, and limitations.
-- Keep sensitive research records and credentials out of public repositories.
+- Validate inputs, preserve provenance and document preprocessing.
+- Use explicit baselines, held-out evaluation and participant-aware research design.
+- Distinguish observed results from synthetic examples and planned experiments.
+- Keep sensitive data and credentials outside public repositories.
+
+[Explore all repositories](https://github.com/amirnasresfahani01?tab=repositories)
