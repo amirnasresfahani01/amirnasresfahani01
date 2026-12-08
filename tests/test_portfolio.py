@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 import unittest
+import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -133,6 +134,23 @@ class PortfolioTests(unittest.TestCase):
             for node in svg.iter():
                 self.assertNotIn(node.tag.split("}")[-1], ("script", "foreignObject"))
                 self.assertFalse(any(k.startswith("on") for k in node.attrib))
+
+    def test_gallery_local_targets(self):
+        for name in ("README.md", "VISUALS.md", "COVERS.md", "EVIDENCE.md"):
+            page = ROOT / name
+            content = page.read_text(encoding="utf-8")
+            anchors = set()
+            for heading in re.findall(r"^#{1,6} (.+)$", content, re.M):
+                anchors.add(re.sub(r"[^\\w -]", "", heading.lower()).replace(" ", "-"))
+            for target in re.findall(r"\\]\\(([^)]+)\\)", content):
+                with self.subTest(page=name, target=target):
+                    if target.startswith("#"):
+                        self.assertIn(target[1:], anchors)
+                    elif not urlsplit(target).scheme:
+                        resolved = (page.parent / urlsplit(target).path).resolve()
+                        self.assertTrue(resolved.is_relative_to(ROOT))
+                        self.assertTrue(resolved.is_file())
+            self.assertEqual(content.count("<details>"), content.count("</details>"))
 
 
 if __name__ == "__main__":
