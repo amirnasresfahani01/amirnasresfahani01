@@ -119,6 +119,21 @@ class PortfolioTests(unittest.TestCase):
                 self.assertNotIn(node.tag.split("}")[-1], ("script", "foreignObject"))
                 self.assertFalse(any(k.startswith("on") for k in node.attrib))
 
+    def test_project_cover_collection(self):
+        gallery = (ROOT / "COVERS.md").read_text(encoding="utf-8")
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("COVERS.md", profile)
+        covers = sorted((ROOT / "assets/covers").glob("*.svg"))
+        self.assertEqual(len(covers), 5)
+        for path in covers:
+            self.assertIn("assets/covers/" + path.name, gallery)
+            svg = ET.parse(path).getroot()
+            self.assertEqual(svg.attrib["viewBox"], "0 0 1280 640")
+            self.assertIsNotNone(svg.find("{http://www.w3.org/2000/svg}title"))
+            for node in svg.iter():
+                self.assertNotIn(node.tag.split("}")[-1], ("script", "foreignObject"))
+                self.assertFalse(any(k.startswith("on") for k in node.attrib))
+
 
 if __name__ == "__main__":
     unittest.main()
