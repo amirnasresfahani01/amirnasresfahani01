@@ -136,7 +136,9 @@ The diagram summarizes existing implementations, not production deployments.
 
 [Static portfolio source](docs/index.html) · [Local preview and GitHub Pages setup](docs/README.md)
 
-The standalone responsive portfolio is versioned here. A live Pages deployment has not been verified.
+The standalone responsive portfolio is versioned here. [Browser verification report](BROWSER.md) · [![Browser checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml)
+
+Eight recorded Chromium viewport/theme scenarios passed. A live Pages deployment has not been verified.
 
 ## Engineering activity
 
