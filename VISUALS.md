@@ -4,6 +4,16 @@
 
 Figures are sourced from the original project repositories and linked to their reports. Observed, historical and synthetic results are explicitly distinguished.
 
+## Gallery contents
+
+- [Observed wearable activity](#wearable-activity-research)
+- [Synthetic rest-activity features](#synthetic-rest-activity-features)
+- [Retail pipeline](#retail-pipeline)
+- [Housing regression](#housing-regression)
+- [Survival classification](#survival-classification)
+- [File search](#file-search)
+- [Portfolio architecture](#portfolio-architecture)
+
 ## Wearable activity research
 
 Exploratory observed aggregate comparison.
