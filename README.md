@@ -10,6 +10,16 @@ I build reproducible Python workflows for applied machine learning, statistical 
 
 [![Five project evidence snapshot: 55 participants; 392,692 accepted retail rows; Ridge MAE 62.51% lower; Titanic accuracy 80.45%; 100 expected search matches](assets/evidence-overview.svg)](EVIDENCE.md)
 
+### Results at a glance
+
+| Project | Recorded result |
+| --- | --- |
+| Wearable activity | 55 participants; 1,481,760 included minutes |
+| Retail analytics | 392,692 accepted of 541,909 source rows |
+| Housing regression | 62.51% lower held-out MAE vs median |
+| Titanic classification | 80.45% accuracy; F1 0.7244 |
+| Local file search | 100 of 100 expected matches |
+
 Recorded metrics from linked reports, not live counters.
 
 ## Featured research · Digital mental health
@@ -113,9 +123,14 @@ Recorded metrics are historical, linked to their evidence, and not live counters
 
 ## Project architecture
 
+<details>
+<summary>Explore the processing flows of all five projects</summary>
+
 [![Simplified processing flows for the five projects](assets/project-architecture.svg)](VISUALS.md)
 
 The diagram summarizes existing implementations, not production deployments.
+
+</details>
 
 ## Portfolio website
 
