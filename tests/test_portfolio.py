@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 import unittest
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "amirnasresfahani01"
@@ -103,6 +104,20 @@ class PortfolioTests(unittest.TestCase):
         for report in reports:
             self.assertIn(report, profile)
         self.assertIn("assets/portfolio-banner.svg", profile)
+
+    def test_profile_graphics(self):
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        for name in ("portfolio-banner.svg", "evidence-overview.svg",
+                     "technical-toolkit.svg", "project-architecture.svg"):
+            path = ROOT / "assets" / name
+            self.assertIn("assets/" + name, profile)
+            svg = ET.parse(path).getroot()
+            self.assertEqual(svg.tag, "{http://www.w3.org/2000/svg}svg")
+            self.assertIn("viewBox", svg.attrib)
+            self.assertIsNotNone(svg.find("{http://www.w3.org/2000/svg}title"))
+            for node in svg.iter():
+                self.assertNotIn(node.tag.split("}")[-1], ("script", "foreignObject"))
+                self.assertFalse(any(k.startswith("on") for k in node.attrib))
 
 
 if __name__ == "__main__":
