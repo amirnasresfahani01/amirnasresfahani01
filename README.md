@@ -4,9 +4,13 @@
 
 **Applied Machine Learning | Data Science | Data Engineering**
 
-I build reproducible Python workflows for statistical analysis, machine learning and data processing. My research interests include digital mental health, wearable sensing and time-series analysis. This portfolio emphasizes working implementations, documented evaluations and transparent limitations.
+I build reproducible Python workflows for applied machine learning, statistical analysis and data engineering, with a research focus on digital mental health and wearable time series.
 
-[Technical evidence index](EVIDENCE.md) · [Portfolio quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+[Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Evidence index](EVIDENCE.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+
+[![Five project evidence snapshot: 55 participants; 392,692 accepted retail rows; Ridge MAE 62.51% lower; Titanic accuracy 80.45%; 100 expected search matches](assets/evidence-overview.svg)](EVIDENCE.md)
+
+Recorded metrics from linked reports, not live counters.
 
 ## Featured research · Digital mental health
 
