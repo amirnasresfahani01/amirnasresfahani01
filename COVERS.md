@@ -33,3 +33,7 @@ Five coordinated 2:1 cover designs. The decorative symbols are illustrative, not
 [![Local File Indexing & Search: 100 / 100 matches; 1,000 synthetic files](assets/covers/search.svg)](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine)
 
 [Source repository](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) · [SVG source](assets/covers/search.svg)
+
+## PNG export for social previews
+
+Open [Export portfolio covers](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/export-covers.yml), select a successful run, and download the `portfolio-social-covers` artifact (sign-in may be required). It contains five 1280 × 640 PNG files; artifacts expire after 30 days and can be regenerated with Run workflow. The export validates PNG headers, dimensions and file size. For local export with Python and Inkscape installed, run `python scripts/export_covers.py` from the repository root. Rendering can vary with renderer and fonts. Inspect the exported images before uploading the matching PNG in each repository's Settings > General > Social preview. This workflow does not modify repository settings.
