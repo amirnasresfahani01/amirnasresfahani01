@@ -1,13 +1,29 @@
 # Static portfolio
 
-Open index.html locally to preview the site (images load from public GitHub repositories). The site uses semantic HTML and responsive CSS; no JavaScript, tracking or build dependencies.
+Open index.html locally to preview the site (images load from public GitHub repositories). The site uses semantic HTML and responsive CSS; no JavaScript, site-owned analytics or build dependencies.
 
-To publish with GitHub Pages, an account owner can select Settings > Pages > Deploy from a branch, main, /docs, then Save. Check the deployment status and actual URL in Settings before sharing it. This repository does not enable Pages automatically.
+## Local verification
 
-All displayed results link to the original public reports. No private information or educational history is included. The site source is versioned independently from the account's profile README.
+From the repository root, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open http://127.0.0.1:8000/ in a browser. Stop the server with Ctrl+C.
 
-## Quality checks
+Run `python -B -m unittest discover -s tests -v` with Python 3.12. The offline checks cover structure, internal anchors and files, approved external link hosts, project evidence links, alternative text and selected public-content restrictions. They do not verify external HTTP availability, full HTML conformance or Git history.
 
-Run `python -B -m unittest discover -s tests -v` from the repository root with Python 3.12. The offline checks cover structure, internal anchors and files, approved external link hosts, project evidence links, image alternative text and selected public-content restrictions. They do not verify external HTTP availability, full HTML conformance, browser rendering, WCAG compliance or Git history. Remote images are hosted by GitHub; loading them makes requests to GitHub. No site-owned analytics are included.
+The [browser verification report](../BROWSER.md) records 24 passing viewport/theme scenarios across three Playwright engines, including 1,824 text contrast comparisons. The [browser workflow](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml) can regenerate screenshot and JSON artifacts. These checks are not complete accessibility certification or manual visual review.
 
-The HTML declares a restrictive Content Security Policy for the static page and checks that all five report links are also present in the profile README. These tests are source-level checks, not browser enforcement tests. GitHub-hosted images remain external dependencies.
+## Publish with GitHub Pages
+
+The account owner can open [Pages settings](https://github.com/amirnasresfahani01/amirnasresfahani01/settings/pages), select Deploy from a branch, main, /docs, then Save. This repository does not enable Pages automatically.
+
+Before sharing a deployed URL:
+
+- Confirm deployment success and the actual URL in Settings.
+- Open the actual HTTPS URL in a private browser window; verify the five project images, four evidence-library links, stylesheet and favicon.
+- Check keyboard navigation, narrow-screen rendering and light/dark mode on the deployed site.
+- Review the published content and external requests; the static source contains no analytics scripts, cookie-setting code or forms, but hosting services have their own policies.
+- Only advertise the live URL after these checks pass.
+
+All displayed results link to the original public reports. The site source is versioned independently from the account profile README. The HTML declares a restrictive Content Security Policy; GitHub-hosted images remain external dependencies.
+
+## Rollback
+
+If a deployment introduces an issue, restore the previous verified source through a reviewed revert pull request. Confirm the next deployment completes. Do not delete the repository or alter unrelated account settings.
