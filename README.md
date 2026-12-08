@@ -138,7 +138,7 @@ The diagram summarizes existing implementations, not production deployments.
 
 The standalone responsive portfolio is versioned here. [Browser verification report](BROWSER.md) · [![Browser checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml)
 
-Eight recorded Chromium viewport/theme scenarios passed. A live Pages deployment has not been verified.
+Twenty-four recorded viewport/theme scenarios passed across Chromium, Firefox and WebKit, including 1,824 targeted text contrast comparisons. A live Pages deployment has not been verified.
 
 ## Engineering activity
 
