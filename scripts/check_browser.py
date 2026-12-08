@@ -26,6 +26,24 @@ with sync_playwright() as p:
             assert page.locator(".library-card").count() == 4
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, theme)
             assert page.locator("img").evaluate_all("(imgs) => imgs.every(i => i.complete && i.naturalWidth > 0)")
+            contrast = page.evaluate("""() => {
+                const rgb = value => value.match(/[\\d.]+/g).slice(0,3).map(Number);
+                const lum = c => rgb(c).map(x => x/255).map(x => x <= .04045 ? x/12.92 : ((x+.055)/1.055)**2.4)
+                    .reduce((sum,x,i) => sum + x*[.2126,.7152,.0722][i],0);
+                const background = el => {
+                    for (let node=el; node; node=node.parentElement) {
+                        const c=getComputedStyle(node).backgroundColor;
+                        if (c !== 'rgba(0, 0, 0, 0)' && c !== 'transparent') return c;
+                    }
+                    throw Error('No opaque background');
+                };
+                const nodes=[...document.querySelectorAll('h1,h2,h3,p,a')].filter(el=>el.textContent.trim());
+                return nodes.map(el => {
+                    const a=lum(getComputedStyle(el).color), b=lum(background(el));
+                    return {tag:el.tagName,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
+                });
+            }""")
+            assert contrast and min(x["ratio"] for x in contrast) >= 4.5, (width, theme, contrast)
             page.keyboard.press("Tab")
             assert page.evaluate("document.activeElement.classList.contains('skip')")
             page.keyboard.press("Enter")
@@ -34,7 +52,9 @@ with sync_playwright() as p:
             page.screenshot(path=str(OUT / f"{width}-{theme}.png"), full_page=True)
             result = {"width": width, "height": height, "theme": theme,
                       "images_loaded": 5, "no_horizontal_overflow": True,
-                      "skip_link": True, "page_errors": errors}
+                      "skip_link": True, "page_errors": errors,
+                      "text_contrast_elements": len(contrast),
+                      "minimum_text_contrast": round(min(x["ratio"] for x in contrast), 3)}
             results.append(result)
             print(json.dumps(result))
             page.close()
