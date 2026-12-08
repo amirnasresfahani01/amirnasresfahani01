@@ -8,7 +8,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--browser", choices=("chromium", "firefox", "webkit"), default="chromium")
 engine = parser.parse_args().browser
 OUT = Path("browser-evidence") / engine
-OUT.mkdir(exist_ok=True)
+OUT.mkdir(parents=True, exist_ok=True)
 URL = "http://127.0.0.1:8000/"
 results = []
 with sync_playwright() as p:
