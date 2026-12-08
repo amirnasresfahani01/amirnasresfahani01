@@ -6,7 +6,7 @@
 
 I build reproducible Python workflows for applied machine learning, statistical analysis and data engineering, with a research focus on digital mental health and wearable time series.
 
-[Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+[Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
 
 [![Five project evidence snapshot: 55 participants; 392,692 accepted retail rows; Ridge MAE 62.51% lower; Titanic accuracy 80.45%; 100 expected search matches](assets/evidence-overview.svg)](EVIDENCE.md)
 
@@ -137,6 +137,12 @@ The diagram summarizes existing implementations, not production deployments.
 [Static portfolio source](docs/index.html) · [Local preview and GitHub Pages setup](docs/README.md)
 
 The standalone responsive portfolio is versioned here. A live Pages deployment has not been verified.
+
+## Engineering activity
+
+[![Repository-level engineering activity snapshot](assets/engineering-activity.svg)](ACTIVITY.md)
+
+[Counting method and source repositories](ACTIVITY.md) · Fixed snapshot; not personal contribution counts.
 
 ## Engineering principles
 
