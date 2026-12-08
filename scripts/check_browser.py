@@ -1,15 +1,19 @@
-"""Render public portfolio in Chromium; verify responsive layout and capture evidence."""
+"""Render public portfolio in a selected Playwright browser; verify responsive layout and capture evidence."""
 import json
+import argparse
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-OUT = Path("browser-evidence")
+parser = argparse.ArgumentParser()
+parser.add_argument("--browser", choices=("chromium", "firefox", "webkit"), default="chromium")
+engine = parser.parse_args().browser
+OUT = Path("browser-evidence") / engine
 OUT.mkdir(exist_ok=True)
 URL = "http://127.0.0.1:8000/"
 results = []
 with sync_playwright() as p:
-    browser = p.chromium.launch()
-    print("Chromium", browser.version)
+    browser = getattr(p, engine).launch()
+    print(engine, browser.version)
     for width, height in [(320, 800), (390, 844), (768, 1024), (1440, 1000)]:
         for theme in ("light", "dark"):
             page = browser.new_page(viewport={"width": width, "height": height},
@@ -50,7 +54,7 @@ with sync_playwright() as p:
             assert page.evaluate("location.hash") == "#main"
             assert not errors, errors
             page.screenshot(path=str(OUT / f"{width}-{theme}.png"), full_page=True)
-            result = {"width": width, "height": height, "theme": theme,
+            result = {"browser": engine, "browser_version": browser.version, "width": width, "height": height, "theme": theme,
                       "images_loaded": 5, "no_horizontal_overflow": True,
                       "skip_link": True, "page_errors": errors,
                       "text_contrast_elements": len(contrast),
