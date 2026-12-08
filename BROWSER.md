@@ -19,3 +19,17 @@ All eight scenarios passed the defined assertions: five project articles, four e
 - Tested revision: `71dac1fba007c00cfcf9eede2909ff98fa915f67`.
 
 These checks are not a comprehensive accessibility audit, human visual review, multi-browser certification or verification of a deployed GitHub Pages site. Screenshots are captured evidence, not manually reviewed design approvals.
+
+## Three-engine verification — 8 December 2026 UTC
+
+The expanded Playwright matrix passed all 24 scenarios on Ubuntu 24.04 at revision `b77072cc69df580ab785e42d755b6df51949c48b`.
+
+| Engine | Version | Scenarios passed | Minimum light contrast | Minimum dark contrast | Evidence archive |
+| --- | --- | ---: | ---: | ---: | --- |
+| Chromium | 134.0.6998.35 | 8/8 | 5.835:1 | 8.572:1 | [Screenshots and JSON](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/runs/47965322296/artifacts/16125393310) |
+| Firefox | 135.0 | 8/8 | 5.835:1 | 8.572:1 | [Screenshots and JSON](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/runs/47965322296/artifacts/16124024195) |
+| WebKit | 18.4 | 8/8 | 5.835:1 | 8.572:1 | [Screenshots and JSON](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/runs/47965322296/artifacts/16124189706) |
+
+Across the matrix: 120 successful image decodes, 1,824 text contrast comparisons (76 elements per scenario), 24 successful skip-link activations, no document-level horizontal overflow and no captured page errors. Contrast uses computed text color and nearest opaque background; the threshold is 4.5:1. The checks do not cover text embedded in images, complex compositing or all accessibility requirements.
+
+[Recorded successful three-engine CI run](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/runs/47965322296). Archives expire after 30 days. The initial matrix run failed because the output parent directory was missing; the directory creation was corrected before the successful recorded run. WebKit on Linux is not physical-device Safari verification.
