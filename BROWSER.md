@@ -19,3 +19,14 @@ All eight scenarios passed the defined assertions: five project articles, four e
 - Tested revision: `71dac1fba007c00cfcf9eede2909ff98fa915f67`.
 
 These checks are not a comprehensive accessibility audit, human visual review, multi-browser certification or verification of a deployed GitHub Pages site. Screenshots are captured evidence, not manually reviewed design approvals.
+
+## Computed text contrast
+
+A subsequent [Chromium run](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/runs/47960481986) on 8 December 2026 UTC tested 76 text-bearing elements per scenario at the same four viewport sizes and two themes. All eight scenarios passed the conservative 4.5:1 threshold.
+
+| Theme | Minimum measured ratio | Threshold |
+| --- | ---: | ---: |
+| Light | 5.835:1 | 4.5:1 |
+| Dark | 8.572:1 | 4.5:1 |
+
+The check uses computed text colors and opaque ancestor backgrounds. It does not evaluate text inside images, complex compositing or all accessibility requirements. Focus outline styling was improved, but full keyboard accessibility is not certified.
