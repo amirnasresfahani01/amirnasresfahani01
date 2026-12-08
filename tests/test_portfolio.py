@@ -109,7 +109,7 @@ class PortfolioTests(unittest.TestCase):
     def test_profile_graphics(self):
         profile = (ROOT / "README.md").read_text(encoding="utf-8")
         for name in ("portfolio-banner.svg", "evidence-overview.svg",
-                     "technical-toolkit.svg", "project-architecture.svg"):
+                     "technical-toolkit.svg", "project-architecture.svg", "engineering-activity.svg"):
             path = ROOT / "assets" / name
             self.assertIn("assets/" + name, profile)
             svg = ET.parse(path).getroot()
@@ -136,7 +136,7 @@ class PortfolioTests(unittest.TestCase):
                 self.assertFalse(any(k.startswith("on") for k in node.attrib))
 
     def test_gallery_local_targets(self):
-        for name in ("README.md", "VISUALS.md", "COVERS.md", "EVIDENCE.md"):
+        for name in ("README.md", "VISUALS.md", "COVERS.md", "EVIDENCE.md", "ACTIVITY.md"):
             page = ROOT / name
             content = page.read_text(encoding="utf-8")
             anchors = set()
@@ -151,6 +151,15 @@ class PortfolioTests(unittest.TestCase):
                         self.assertTrue(resolved.is_relative_to(ROOT))
                         self.assertTrue(resolved.is_file())
             self.assertEqual(content.count("<details>"), content.count("</details>"))
+
+    def test_website_evidence_library(self):
+        self.assertIn("evidence", self.page.ids)
+        self.assertIn("#evidence", self.page.urls)
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        for name in ("VISUALS.md", "COVERS.md", "ACTIVITY.md", "EVIDENCE.md"):
+            self.assertTrue((ROOT / name).is_file())
+            self.assertIn(name, profile)
+            self.assertIn(f"https://github.com/{OWNER}/{OWNER}/blob/main/{name}", self.page.urls)
 
 
 if __name__ == "__main__":
