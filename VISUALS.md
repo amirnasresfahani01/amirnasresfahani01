@@ -51,3 +51,9 @@ Synthetic benchmark on hosted Windows and Ubuntu runners.
 [![File search](https://raw.githubusercontent.com/amirnasresfahani01/local-file-indexing-and-search-engine/main/assets/search-benchmark.svg)](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md)
 
 [Report and methodology](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine/blob/main/docs/measured-benchmark.md)
+
+## Portfolio architecture
+
+![Simplified project processing flows](assets/project-architecture.svg)
+
+![Technical toolkit grouped by domain](assets/technical-toolkit.svg)
