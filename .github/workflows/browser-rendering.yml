@@ -1,0 +1,52 @@
+name: Browser rendering checks
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'scripts/check_browser.py'
+      - '.github/workflows/browser-rendering.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'scripts/check_browser.py'
+      - '.github/workflows/browser-rendering.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  chromium:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install browser test tooling
+        run: |
+          python3 -m venv .browser-venv
+          .browser-venv/bin/python -m pip install playwright==1.51.0
+          .browser-venv/bin/python -m playwright install --with-deps chromium
+      - name: Render and test
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 --directory docs > /tmp/portfolio-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" || true' EXIT
+          for i in $(seq 1 20); do
+            if curl --fail --silent http://127.0.0.1:8000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          .browser-venv/bin/python scripts/check_browser.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portfolio-browser-evidence
+          path: browser-evidence/
+          if-no-files-found: error
+          retention-days: 30
