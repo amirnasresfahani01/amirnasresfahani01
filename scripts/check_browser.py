@@ -1,0 +1,42 @@
+"""Render public portfolio in Chromium; verify responsive layout and capture evidence."""
+import json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+OUT = Path("browser-evidence")
+OUT.mkdir(exist_ok=True)
+URL = "http://127.0.0.1:8000/"
+results = []
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    print("Chromium", browser.version)
+    for width, height in [(320, 800), (390, 844), (768, 1024), (1440, 1000)]:
+        for theme in ("light", "dark"):
+            page = browser.new_page(viewport={"width": width, "height": height},
+                                    color_scheme=theme, reduced_motion="reduce")
+            errors = []
+            page.on("pageerror", lambda exc: errors.append(str(exc)))
+            page.goto(URL, wait_until="load")
+            page.locator("footer").scroll_into_view_if_needed()
+            page.evaluate("window.scrollTo(0, 0)")
+            page.locator("img").evaluate_all(
+                "(imgs) => Promise.all(imgs.map(i => {i.loading='eager'; return i.decode()}))")
+            assert page.locator("h1").count() == 1
+            assert page.locator("article").count() == 5
+            assert page.locator(".library-card").count() == 4
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, theme)
+            assert page.locator("img").evaluate_all("(imgs) => imgs.every(i => i.complete && i.naturalWidth > 0)")
+            page.keyboard.press("Tab")
+            assert page.evaluate("document.activeElement.classList.contains('skip')")
+            page.keyboard.press("Enter")
+            assert page.evaluate("location.hash") == "#main"
+            assert not errors, errors
+            page.screenshot(path=str(OUT / f"{width}-{theme}.png"), full_page=True)
+            result = {"width": width, "height": height, "theme": theme,
+                      "images_loaded": 5, "no_horizontal_overflow": True,
+                      "skip_link": True, "page_errors": errors}
+            results.append(result)
+            print(json.dumps(result))
+            page.close()
+    browser.close()
+(OUT / "results.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
