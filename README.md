@@ -100,6 +100,8 @@ Recorded metrics are historical, linked to their evidence, and not live counters
 
 ## Technical toolkit
 
+[![Technical toolkit: applied ML, statistical computing, data engineering and software engineering](assets/technical-toolkit.svg)](EVIDENCE.md)
+
 | Domain | Tools and methods used in projects |
 | --- | --- |
 | Programming & analysis | Python, SQL, NumPy, pandas, Jupyter |
@@ -108,6 +110,12 @@ Recorded metrics are historical, linked to their evidence, and not live counters
 | Data engineering | Apache Spark, Hadoop, SQLite, MySQL, MongoDB, Docker |
 | Visualization | Matplotlib, Seaborn, reproducible SVG reports |
 | Engineering quality | Git, GitHub Actions, unittest, uv, locked environments |
+
+## Project architecture
+
+[![Simplified processing flows for the five projects](assets/project-architecture.svg)](VISUALS.md)
+
+The diagram summarizes existing implementations, not production deployments.
 
 ## Portfolio website
 
