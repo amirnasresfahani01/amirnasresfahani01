@@ -6,7 +6,7 @@
 
 I build reproducible Python workflows for applied machine learning, statistical analysis and data engineering, with a research focus on digital mental health and wearable time series.
 
-[Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+[LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
 
 [![Five project evidence snapshot: 55 participants; 392,692 accepted retail rows; Ridge MAE 62.51% lower; Titanic accuracy 80.45%; 100 expected search matches](assets/evidence-overview.svg)](EVIDENCE.md)
 
