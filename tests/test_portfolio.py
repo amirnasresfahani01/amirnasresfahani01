@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "amirnasresfahani01"
+LINKEDIN_PROFILE = "https://www.linkedin.com/in/amirnasresfahani/"
 PROJECTS = {
     "mental-health-activity-analysis",
     "ecommerce-customer-analytics",
@@ -62,13 +63,22 @@ class PortfolioTests(unittest.TestCase):
                     self.assertIn(p.fragment, self.page.ids)
                 elif p.scheme:
                     self.assertEqual(p.scheme, "https")
-                    self.assertIn(p.netloc, ("github.com", "raw.githubusercontent.com"))
-                    self.assertEqual(p.path.split("/")[1], OWNER)
+                    if p.netloc == "www.linkedin.com":
+                        self.assertEqual(url, LINKEDIN_PROFILE)
+                    else:
+                        self.assertIn(p.netloc, ("github.com", "raw.githubusercontent.com"))
+                        self.assertEqual(p.path.split("/")[1], OWNER)
                 else:
                     self.assertFalse(p.netloc)
                     target = (ROOT / "docs" / p.path).resolve()
                     self.assertTrue(target.is_relative_to(ROOT / "docs"))
                     self.assertTrue(target.is_file())
+
+    def test_professional_profile_link(self):
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"[LinkedIn]({LINKEDIN_PROFILE})", profile)
+        self.assertIn(LINKEDIN_PROFILE, self.page.urls)
+        self.assertFalse(any(i.get("src") == LINKEDIN_PROFILE for i in self.page.images))
 
     def test_project_evidence_and_images(self):
         self.assertEqual(len(self.page.images), 5)
