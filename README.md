@@ -1,26 +1,22 @@
-# Amir Nasr Esfahani
-
 ![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)
 
-**Applied Machine Learning | Data Science | Data Engineering**
+## Applied machine learning and data engineering
 
-I build reproducible Python workflows for applied machine learning, statistical analysis and data engineering, with a research focus on digital mental health and wearable time series.
+I study how wrist activity varies across groups and build Python and SQL pipelines for retail analytics, regression and classification. Each project links to its evaluation, source code and limitations.
 
 [LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
-
-[![Five project evidence snapshot: 55 participants; 392,692 accepted retail rows; Ridge MAE 62.51% lower; Titanic accuracy 80.45%; 100 expected search matches](assets/evidence-overview.svg)](EVIDENCE.md)
 
 ### Results at a glance
 
 | Project | Recorded result |
 | --- | --- |
-| Wearable activity | 55 participants; 1,481,760 included minutes |
-| Retail analytics | 392,692 accepted of 541,909 source rows |
-| Housing regression | 62.51% lower held-out MAE vs median |
-| Titanic classification | 80.45% accuracy; F1 0.7244 |
-| Local file search | 100 of 100 expected matches |
+| [Wearable activity](https://github.com/amirnasresfahani01/mental-health-activity-analysis) | 55 participants; 1,481,760 included minutes |
+| [Retail analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | 392,692 accepted of 541,909 source rows |
+| [Housing regression](https://github.com/amirnasresfahani01/house-price-prediction) | 62.51% lower held-out MAE vs median |
+| [Titanic classification](https://github.com/amirnasresfahani01/titanic-ml-project) | 80.45% accuracy; F1 0.7244 |
+| [Local file search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | 100 of 100 expected matches |
 
-Recorded metrics from linked reports, not live counters.
+[View the five-project snapshot](assets/evidence-overview.svg) · [Check sources and measurement limits](EVIDENCE.md)
 
 ## Featured research · Digital mental health
 
@@ -42,9 +38,9 @@ A research prototype for minute-level actigraphy: streaming validation, particip
 
 [![Automated checks](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/actions)
 
-Data validation · Apache Spark · RFM segmentation
+PostgreSQL · Python · Apache Spark · RFM segmentation
 
-**541,909 source rows · Python–Spark aggregation parity verified.**
+**392,692 accepted sales lines across 37 countries.** The [SQL integration report](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/advanced_sql/phase8/FINAL_REPORT.md) checks row decisions and customer totals against Python.
 
 [View report and methodology](https://github.com/amirnasresfahani01/ecommerce-customer-analytics/blob/main/docs/verified-retail-dashboard.md) · [Source code](https://github.com/amirnasresfahani01/ecommerce-customer-analytics)
 
@@ -138,7 +134,7 @@ The diagram summarizes existing implementations, not production deployments.
 
 The standalone responsive portfolio is versioned here. [Browser verification report](BROWSER.md) · [![Browser checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml)
 
-Twenty-four recorded viewport/theme scenarios passed across Chromium, Firefox and WebKit, including 1,824 targeted text contrast comparisons. A live Pages deployment has not been verified.
+In the previous browser report, 24 recorded viewport/theme scenarios passed across Chromium, Firefox and WebKit, including 1,824 targeted text contrast comparisons. A live Pages deployment has not been verified.
 
 ## Engineering activity
 
