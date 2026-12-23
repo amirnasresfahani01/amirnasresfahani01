@@ -14,11 +14,11 @@ I build reproducible Python workflows for applied machine learning, statistical 
 
 | Project | Recorded result |
 | --- | --- |
-| Wearable activity | 55 participants; 1,481,760 included minutes |
-| Retail analytics | 392,692 accepted of 541,909 source rows |
-| Housing regression | 62.51% lower held-out MAE vs median |
-| Titanic classification | 80.45% accuracy; F1 0.7244 |
-| Local file search | 100 of 100 expected matches |
+| [Wearable activity](https://github.com/amirnasresfahani01/mental-health-activity-analysis) | 55 participants; 1,481,760 included minutes |
+| [Retail analytics](https://github.com/amirnasresfahani01/ecommerce-customer-analytics) | 392,692 accepted of 541,909 source rows |
+| [Housing regression](https://github.com/amirnasresfahani01/house-price-prediction) | 62.51% lower held-out MAE vs median |
+| [Titanic classification](https://github.com/amirnasresfahani01/titanic-ml-project) | 80.45% accuracy; F1 0.7244 |
+| [Local file search](https://github.com/amirnasresfahani01/local-file-indexing-and-search-engine) | 100 of 100 expected matches |
 
 Recorded metrics from linked reports, not live counters.
 
