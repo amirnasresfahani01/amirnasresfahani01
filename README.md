@@ -4,7 +4,7 @@
 
 I study how wrist activity varies across groups and build Python and SQL pipelines for retail analytics, regression and classification. Each project links to its evaluation, source code and limitations.
 
-[LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+[**Live portfolio**](https://amirnasresfahani01.github.io/amirnasresfahani01/) · [Interactive reports](https://amirnasresfahani01.github.io/amirnasresfahani01/#reports) · [LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
 
 [Download the five project reports](docs/project-reports.pdf) · [Explore three engineering labs](labs/README.md)
 
@@ -132,11 +132,11 @@ The diagram summarizes existing implementations, not production deployments.
 
 ## Portfolio website
 
-[Static portfolio source](docs/index.html) · [Local preview and GitHub Pages setup](docs/README.md)
+[Visit the website](https://amirnasresfahani01.github.io/amirnasresfahani01/) · [Static portfolio source](docs/index.html) · [Local preview and GitHub Pages setup](docs/README.md)
 
 The standalone responsive portfolio is versioned here. [Browser verification report](BROWSER.md) · [![Browser checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml/badge.svg?branch=main)](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/browser-rendering.yml)
 
-In the previous browser report, 24 recorded viewport/theme scenarios passed across Chromium, Firefox and WebKit, including 1,824 targeted text contrast comparisons. A live Pages deployment has not been verified.
+In the previous browser report, 24 recorded viewport/theme scenarios passed across Chromium, Firefox and WebKit, including 1,824 targeted text contrast comparisons. GitHub Pages serves the site from the docs directory on main.
 
 ## Engineering activity
 

@@ -63,7 +63,9 @@ class PortfolioTests(unittest.TestCase):
                     self.assertIn(p.fragment, self.page.ids)
                 elif p.scheme:
                     self.assertEqual(p.scheme, "https")
-                    if p.netloc == "www.linkedin.com":
+                    if p.netloc == f"{OWNER}.github.io":
+                        self.assertEqual(url, f"https://{OWNER}.github.io/{OWNER}/")
+                    elif p.netloc == "www.linkedin.com":
                         self.assertEqual(url, LINKEDIN_PROFILE)
                     else:
                         self.assertIn(p.netloc, ("github.com", "raw.githubusercontent.com"))
@@ -79,6 +81,16 @@ class PortfolioTests(unittest.TestCase):
         self.assertIn(f"[LinkedIn]({LINKEDIN_PROFILE})", profile)
         self.assertIn(LINKEDIN_PROFILE, self.page.urls)
         self.assertFalse(any(i.get("src") == LINKEDIN_PROFILE for i in self.page.images))
+
+    def test_live_report_navigation(self):
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"https://{OWNER}.github.io/{OWNER}/", profile)
+        for number in range(1, 6):
+            name = f"report-{number}.html"
+            self.assertIn(name, self.page.urls)
+            report = (ROOT / "docs" / name).read_text(encoding="utf-8")
+            self.assertIn('href="index.html#reports"', report)
+            self.assertIn(f'href="report-{number % 5 + 1}.html"', report)
 
     def test_project_evidence_and_images(self):
         self.assertEqual(len(self.page.images), 5)
