@@ -24,4 +24,4 @@ Run `python -m mlops.train` followed by `python -m uvicorn mlops.app:app --port 
 
 For optional experiment tracking install `mlflow-skinny==3.19.0`, `sqlalchemy==2.1.10` and `alembic` then run `python -m mlops.train --track`. The tracking store is local. The container runs retrieval by default. From this directory build with `docker build -t ane-labs .` and run with `docker run --rm -p 127.0.0.1:8001:8001 ane-labs`.
 
-AI-assisted implementation. Review the tests and scope before reusing these examples.
+Review the tests and scope before reusing these examples.
