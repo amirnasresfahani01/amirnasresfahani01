@@ -2,6 +2,8 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
+import sys
+import subprocess
 import unittest
 import re
 import xml.etree.ElementTree as ET
@@ -102,6 +104,17 @@ class PortfolioTests(unittest.TestCase):
             report = (ROOT / "docs" / name).read_text(encoding="utf-8")
             self.assertIn('href="index.html#reports"', report)
             self.assertIn(f'href="report-{number % 5 + 1}.html"', report)
+
+    def test_reports_match_their_data(self):
+        result = subprocess.run([sys.executable, "-B", "scripts/build_reports.py", "--check"],
+                                cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for number in range(1, 6):
+            report = (ROOT / f"docs/report-{number}.html").read_text(encoding="utf-8")
+            self.assertEqual(report.count("<h1>"), 1)
+            self.assertNotIn("<script", report)
+            self.assertIn("default-src 'none'", report)
+            self.assertEqual(report.count("<svg"), report.count('role="img" aria-label='))
 
     def test_project_evidence_and_images(self):
         self.assertEqual(len(self.page.images), 5)
