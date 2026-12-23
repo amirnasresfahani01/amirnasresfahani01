@@ -2,6 +2,10 @@
 
 Open index.html locally to preview the site (images load from public GitHub repositories). The site uses semantic HTML and responsive CSS; no JavaScript, site-owned analytics or build dependencies.
 
+## Reports
+
+Five standalone reports use native disclosure panels and meters. Open the PDF for a printable snapshot. The labs require a separate Python environment.
+
 ## Local verification
 
 From the repository root, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open http://127.0.0.1:8000/ in a browser. Stop the server with Ctrl+C.
