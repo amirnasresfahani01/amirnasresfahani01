@@ -5,8 +5,66 @@
 /* Keep keyboard focus distinct on light and dark surfaces. */
 a:focus-visible{outline:3px solid #a34a00;outline-offset:4px}header a:focus-visible,.hero a:focus-visible{outline-color:#f2c879}@media(prefers-color-scheme:dark){a:focus-visible{outline-color:#f2c879}}@media(forced-colors:active){a:focus-visible{outline:3px solid Highlight}}
 
-.hero {background:radial-gradient(ellipse at 98% 0%,#174b54,transparent 58%),#102238}
-.hero .reports {display:inline-block;color:#fff;padding:.65rem 1rem;font-weight:650}
-.project .metric {font-variant-numeric:tabular-nums}
-.project .links a,.library-card a {text-decoration-thickness:1px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Portfolio layout */
+:root{--accent:#05675e;--bg:#f4f6f7;--border:#d2dde1}
+body{overflow-wrap:anywhere}
+header{background:#0b2031;border-bottom:1px solid #284353}
+nav,main,footer{max-width:1180px}
+nav{padding-block:1.15rem}
+nav a{text-decoration:none;font-size:.94rem;font-weight:600}
+nav a:hover,.links a:hover{text-decoration:underline}
+.brand{font-size:1.1rem;color:#fff}
+.brand span{letter-spacing:.07em;color:#81ead2;margin-right:10px;border-right:1px solid #618393;padding-right:14px}
+main{padding-top:2rem}
+section{margin-bottom:4.5rem}
+.hero{background:#0b2031 url(waves.svg) right center/51% auto no-repeat;position:relative;overflow:hidden;padding:clamp(2rem,5vw,4.4rem);border-radius:24px}
+.intro{max-width:49%}
+.eyebrow{font-size:.77rem;letter-spacing:.15em;margin:0 0 .65rem}
+h1,h2,h3{letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(3.2rem,6.6vw,5.75rem);letter-spacing:-.058em;line-height:1.01;margin:.27em 0}
+h2{font-size:clamp(2rem,4vw,2.85rem);margin:.2em 0 .45em}
+h3{font-size:1.45rem;margin:.5rem 0}
+.summary{font-size:1.12rem;color:#d0dfeb;line-height:1.6}
+.actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-top:1.8rem}
+.primary,.hero .reports{display:inline-block;font-size:.96rem;font-weight:700;padding:.75rem 1.1rem;border-radius:9px;text-decoration:none}
+.hero .reports{border:1px solid #7791a3;color:white}
+.primary:hover{background:#a6f5e6}
+.hero .reports:hover{background:#284353}
+section>p:not(.eyebrow){max-width:68ch;color:var(--muted)}
+.grid,.library{margin-top:1.8rem;gap:1.5rem}
+.project,.library-card,.methods div{border-radius:18px}
+.copy,.library-card,.methods div{padding:clamp(1.25rem,3vw,2rem)}
+.project{box-shadow:0 6px 22px #10223808}
+.metric{font-size:1.12rem;font-variant-numeric:tabular-nums}
+.links a{font-weight:650;text-decoration:none}
+.links{margin-top:1.4rem;gap:.55rem 1.1rem}
+.figure{min-width:0}
+.featured{align-items:stretch}
+.reportlist{border-block:1px solid var(--border);margin:1.65rem 0}
+.reportlist a{display:grid;grid-template-columns:3rem 1fr 1fr 2rem;align-items:center;padding:1.3rem .6rem;text-decoration:none;gap:.7rem}
+.reportlist a+a{border-top:1px solid var(--border)}
+.reportlist strong{font-size:1.2rem;color:var(--text)}
+.reportlist small{color:var(--muted);font-size:.98rem}
+.reportlist span{font:600 .92rem monospace}
+.reportlist b{font-size:1.35rem}
+.reportlist a:hover{background:var(--surface)}
+.pdf{font-weight:700}
+.library-card h3{font-size:1.2rem}
+footer{padding-bottom:3rem}
+@media(prefers-color-scheme:dark){:root{--accent:#85e6d3;--bg:#091823;--border:#354958;--surface:#112636}}
+@media(max-width:850px){
+.intro{max-width:60%}.hero{background-size:41% auto}
+.featured{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.methods{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+nav{padding:1rem;gap:.8rem}nav div{gap:.4rem 1rem}nav a{font-size:.88rem}
+main{padding-top:1rem}.hero{padding:1.55rem 1.2rem 9rem;background-size:100% 160px;background-position:center bottom}
+.intro{max-width:100%}.summary{font-size:1rem}.eyebrow{font-size:.68rem}
+h1{font-size:clamp(2.5rem,11vw,4rem)}.primary,.hero .reports{padding:.6rem .7rem;font-size:.86rem}
+.actions{gap:.5rem}.library{grid-template-columns:1fr}
+.reportlist a{grid-template-columns:1.8rem 1fr 1rem;gap:.2rem .4rem}
+.reportlist small{grid-column:2}.reportlist b{grid-column:3;grid-row:1}
+.reportlist strong{font-size:1.06rem}section{margin-bottom:3rem}
+}
+@media(prefers-reduced-motion:no-preference){.project,.reportlist a{transition:box-shadow .2s ease,background-color .2s ease}.project:hover{box-shadow:0 10px 38px #123c5217}}
