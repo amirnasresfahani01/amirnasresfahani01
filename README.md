@@ -1,12 +1,16 @@
-[![Visit my portfolio — Amir Nasr Esfahani](assets/visit-portfolio.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
-
 [![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
+
+<p align="center">
+  <a href="https://amirnasresfahani01.github.io/amirnasresfahani01/"><img src="assets/portfolio-link.svg" width="144" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/amirnasresfahani/"><img src="assets/linkedin-link.svg" width="144" alt="LinkedIn"></a>
+  <a href="docs/Amir-Nasr-Esfahani-CV.pdf"><img src="assets/resume-link.svg" width="144" alt="Resume"></a>
+</p>
 
 ## Applied machine learning and data engineering
 
 I study how wrist activity varies across groups and build Python and SQL pipelines for retail analytics, regression and classification. Each project links to its evaluation, source code and limitations.
 
-[**Live portfolio**](https://amirnasresfahani01.github.io/amirnasresfahani01/) · [Interactive reports](https://amirnasresfahani01.github.io/amirnasresfahani01/#reports) · [LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
+[Interactive reports](https://amirnasresfahani01.github.io/amirnasresfahani01/#reports) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
 
 [Download the five project reports](docs/project-reports.pdf) · [Explore three engineering labs](labs/README.md)
 
