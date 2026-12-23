@@ -1,4 +1,6 @@
-![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)
+[![Visit my portfolio — Amir Nasr Esfahani](assets/visit-portfolio.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
+
+[![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
 
 ## Applied machine learning and data engineering
 
