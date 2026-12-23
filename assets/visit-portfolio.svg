@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="148" viewBox="0 0 1080 148" role="img">
+  <title>Visit my portfolio — Amir Nasr Esfahani</title>
+  <defs>
+    <linearGradient id="mint"><stop stop-color="#6ce6d0"/><stop offset="1" stop-color="#a8f3da"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1078" height="146" rx="26" fill="url(#mint)" stroke="#219b89" stroke-width="2"/>
+  <g fill="none" stroke="#092438" stroke-width="4">
+    <circle cx="87" cy="74" r="36"/>
+    <ellipse cx="87" cy="74" rx="16" ry="36"/>
+    <path d="M53 62h68M53 86h68"/>
+  </g>
+  <text x="533" y="93" fill="#092438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="56">Visit my portfolio</text>
+  <circle cx="992" cy="74" r="46" fill="#092438"/>
+  <path d="M974 92l36-36m-33 0h33v33" stroke="#a8f3da" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
