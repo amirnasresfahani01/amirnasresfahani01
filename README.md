@@ -6,6 +6,8 @@ I study how wrist activity varies across groups and build Python and SQL pipelin
 
 [LinkedIn](https://www.linkedin.com/in/amirnasresfahani/) · [Research](#featured-research--digital-mental-health) · [Projects](#selected-projects) · [Visual gallery](VISUALS.md) · [Project covers](COVERS.md) · [Evidence index](EVIDENCE.md) · [Engineering activity](ACTIVITY.md) · [Quality checks](https://github.com/amirnasresfahani01/amirnasresfahani01/actions/workflows/portfolio-quality.yml)
 
+[Download the five project reports](docs/project-reports.pdf) · [Explore three engineering labs](labs/README.md)
+
 ### Results at a glance
 
 | Project | Recorded result |
