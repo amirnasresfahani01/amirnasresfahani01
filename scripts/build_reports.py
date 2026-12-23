@@ -99,7 +99,7 @@ def retail():
     months = [(names[int(m[5:]) - 1], m[:4], v) for m, v in d["monthly"]]
 
     def draw(w, narrow):
-        left, bottom, top, h = 44, 232, 26, 270
+        left, bottom, top, h = 44, 232, 26, 278
         slot = (w - left - 4) / len(months)
         width = min(24, slot - (4 if narrow else 14))
         y = lambda v: bottom - v / 1.2e6 * (bottom - top)
@@ -152,7 +152,7 @@ def housing():
     top = 800_000
 
     def draw(w, narrow):
-        left, upper, size = 48, 24, min(w - 72, 470)
+        left, upper, size = 48, 30, min(w - 72, 470)
         base = upper + size
         x0 = left if narrow else (w - size) / 2
         px = lambda v: x0 + v / top * size
@@ -315,7 +315,7 @@ def titanic():
 
     def draw(w, narrow):
         size = min(w - 72, 420)
-        x0, top = (48 if narrow else (w - size) / 2), 20
+        x0, top = (48 if narrow else (w - size) / 2), 26
         base = top + size
         px, py = (lambda v: x0 + v * size), (lambda v: base - v * size)
         out = []
