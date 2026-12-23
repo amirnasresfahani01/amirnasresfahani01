@@ -78,7 +78,18 @@ class PortfolioTests(unittest.TestCase):
 
     def test_professional_profile_link(self):
         profile = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn(f"[LinkedIn]({LINKEDIN_PROFILE})", profile)
+        self.assertIn(f'<a href="{LINKEDIN_PROFILE}"><img src="assets/linkedin-link.svg"', profile)
+        row = profile.split("</p>", 1)[0]
+        self.assertTrue(row.startswith("[![Amir Nasr Esfahani"))
+        for label, url in [
+            ("Portfolio", f"https://{OWNER}.github.io/{OWNER}/"),
+            ("LinkedIn", LINKEDIN_PROFILE),
+            ("Resume", "docs/Amir-Nasr-Esfahani-CV.pdf"),
+        ]:
+            image = f"assets/{label.lower()}-link.svg"
+            self.assertIn(f'<a href="{url}"><img src="{image}" width="144" alt="{label}"></a>', row)
+            self.assertEqual(ET.parse(ROOT / image).getroot().get("viewBox"), "0 0 144 38")
+        self.assertTrue((ROOT / "docs/Amir-Nasr-Esfahani-CV.pdf").read_bytes().startswith(b"%PDF-"))
         self.assertIn(LINKEDIN_PROFILE, self.page.urls)
         self.assertFalse(any(i.get("src") == LINKEDIN_PROFILE for i in self.page.images))
 
