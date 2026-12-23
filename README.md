@@ -1,4 +1,6 @@
-[![Visit my portfolio — Amir Nasr Esfahani](assets/visit-portfolio.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
+<p align="center">
+  <a href="https://amirnasresfahani01.github.io/amirnasresfahani01/"><img src="assets/visit-portfolio.svg" width="240" alt="Visit my portfolio — Amir Nasr Esfahani"></a>
+</p>
 
 [![Amir Nasr Esfahani — Applied AI, Data Science and Data Engineering](assets/portfolio-banner.svg)](https://amirnasresfahani01.github.io/amirnasresfahani01/)
 
