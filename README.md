@@ -21,7 +21,7 @@ I use data analysis and machine learning to study health and human behaviour. My
 - **Method:** participant-level comparison with bootstrap uncertainty, reproduced by a second implementation
 - **Limits:** exploratory and unadjusted, so it does not support diagnosis or causal claims
 
-[Read the report](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md) · [Interactive version](https://amirnasresfahani01.github.io/amirnasresfahani01/report-4.html) · [Code](https://github.com/amirnasresfahani01/mental-health-activity-analysis)
+[Read the report](https://github.com/amirnasresfahani01/mental-health-activity-analysis/blob/main/docs/depresjon-aggregate-report.md) · [Visual report](https://amirnasresfahani01.github.io/amirnasresfahani01/report-4.html) · [Code](https://github.com/amirnasresfahani01/mental-health-activity-analysis)
 
 ## Selected projects
 

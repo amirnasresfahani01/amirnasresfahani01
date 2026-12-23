@@ -4,7 +4,7 @@ Open index.html locally to preview the site (images load from public GitHub repo
 
 ## Reports
 
-Five standalone reports use native disclosure panels and meters. Open the PDF for a printable snapshot. The labs require a separate Python environment.
+Five report pages show the results as SVG and HTML charts, with data tables, light and dark themes and a mobile layout. `scripts/build_reports.py` generates them from `scripts/report_data.json`; edit those files, not the pages. `scripts/export_model_data.py` recreates the model data and stops if the metrics differ from the published evaluations. The PDF is a printable copy of the five pages. The labs require a separate Python environment.
 
 ## Local verification
 

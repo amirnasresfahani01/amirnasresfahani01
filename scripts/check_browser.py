@@ -62,5 +62,18 @@ with sync_playwright() as p:
             results.append(result)
             print(json.dumps(result))
             page.close()
+            for number in range(1, 6):
+                report = browser.new_page(viewport={"width": width, "height": height}, color_scheme=theme)
+                report.goto(f"{URL}report-{number}.html", wait_until="load")
+                assert report.evaluate("document.documentElement.scrollWidth <= innerWidth"), (number, width, theme)
+                clipped = report.evaluate("""() => [...document.querySelectorAll('svg')]
+                    .filter(svg => svg.getBoundingClientRect().width)
+                    .flatMap(svg => [...svg.querySelectorAll('text')].filter(t => {
+                        const a = t.getBoundingClientRect(), b = svg.getBoundingClientRect();
+                        return a.left < b.left - 1 || a.right > b.right + 1 || a.top < b.top - 1 || a.bottom > b.bottom + 1;
+                    }).map(t => t.textContent))""")
+                assert not clipped, (number, width, theme, clipped)
+                report.screenshot(path=str(OUT / f"report-{number}-{width}-{theme}.png"), full_page=True)
+                report.close()
     browser.close()
 (OUT / "results.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
