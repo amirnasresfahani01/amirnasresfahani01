@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://amirnasresfahani01.github.io/amirnasresfahani01/"><img src="assets/portfolio-link.svg" width="144" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/amirnasresfahani/"><img src="assets/linkedin-link.svg" width="144" alt="LinkedIn"></a>
-  <a href="docs/Amir-Nasr-Esfahani-CV.pdf"><img src="assets/resume-link.svg" width="144" alt="Resume"></a>
 </p>
 
 I use data analysis and machine learning to study health and human behaviour. My main project asks how everyday movement, recorded by wrist sensors, differs between people with depression and healthy controls. I also build tested Python and SQL pipelines for prediction and customer analytics.
