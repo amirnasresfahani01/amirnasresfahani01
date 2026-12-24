@@ -57,3 +57,5 @@ I use data analysis and machine learning to study health and human behaviour. My
 </details>
 
 Results are recorded evaluations from the linked reports, not live figures.
+
+Code licence: [MIT](LICENSE).
